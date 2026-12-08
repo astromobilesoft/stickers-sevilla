@@ -3,6 +3,24 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"kit2627a",
+         "name":"Camiseta 26-27 (1)",
+         "animated_sticker_pack":false,
+         "stickers":"28"
+      },
+      {
+         "identifier":"kit2627b",
+         "name":"Camiseta 26-27 (2)",
+         "animated_sticker_pack":false,
+         "stickers":"28"
+      },
+      {
+         "identifier":"kit2627c",
+         "name":"Camiseta 26-27 (3)",
+         "animated_sticker_pack":false,
+         "stickers":"28"
+      },      
+      {
          "identifier":"kit2526a",
          "name":"Camiseta 25-26 (1)",
          "animated_sticker_pack":false,
